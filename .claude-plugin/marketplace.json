@@ -1,0 +1,11 @@
+{
+  "name": "mannequin-reference-video",
+  "owner": { "name": "TryH3", "url": "https://tryh3.com" },
+  "plugins": [
+    {
+      "name": "mannequin-reference-video",
+      "source": "./",
+      "description": "Turn a video into a faceless mannequin motion reference. Generation uses TryH3 credits."
+    }
+  ]
+}

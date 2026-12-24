@@ -1,0 +1,10 @@
+{
+  "name": "mannequin-reference-video",
+  "version": "0.1.0",
+  "description": "Turn a video into a faceless mannequin motion reference. Generation uses TryH3 credits.",
+  "author": { "name": "TryH3", "url": "https://tryh3.com" },
+  "homepage": "https://github.com/tryh3-com/mannequin-reference-video",
+  "repository": "https://github.com/tryh3-com/mannequin-reference-video",
+  "license": "MIT",
+  "keywords": ["mannequin", "video-to-mannequin", "white-model", "motion-reference", "video-to-video", "seedance"]
+}
